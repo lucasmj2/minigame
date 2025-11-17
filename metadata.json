@@ -1,0 +1,5 @@
+{
+  "name": "Aero Invaders",
+  "description": "A retro-style minigame where you control an airplane to shoot down descending enemy spaceships. Test your reflexes, rack up points, and survive as long as you can!",
+  "requestFramePermissions": []
+}
